@@ -1,1 +1,1 @@
-# rightway-
+# rightway
